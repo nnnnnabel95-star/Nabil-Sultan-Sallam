@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل طالب</title>
+</head>
+<body>
+  <h2>تسجيل طالب جديد</h2>
+
+  <form action="save_student.php" method="POST">
+    <label>الاسم:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>البريد الإلكتروني:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>الدرجة:</label><br>
+    <input type="number" name="grade" step="0.01" required><br><br>
+
+    <button type="submit">حفظ</button>
+  </form>
+</body>
+</html>
